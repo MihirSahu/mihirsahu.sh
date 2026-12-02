@@ -48,6 +48,11 @@ const Builds = () => {
     <Section title="Builds" headingLevel={1}>
       <div className="flex flex-col">
         <BuildTemplate
+          name="Troupe for Hermes"
+          description="Native iPhone and iPad client for chatting with your self-hosted Hermes bots, sending files, and browsing their routines."
+          url="https://apps.apple.com/app/troupe-for-hermes/id6833103748"
+        />
+        <BuildTemplate
           name="Grok Vault"
           description="Browser-authenticated macOS CLI for archiving Grok Bot conversations to Markdown for Obsidian"
           url="https://github.com/MihirSahu/grok-bot-export"
