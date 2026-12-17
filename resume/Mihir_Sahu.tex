@@ -1,0 +1,263 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{tikz}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.78in}
+\addtolength{\textheight}{1.62in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubheadingTwoRoles}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{1\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\newcommand{\ExternalLink}{%
+    \tikz[x=1.2ex, y=1.2ex, baseline=-0.05ex]{%
+        \begin{scope}[x=1ex, y=1ex]
+            \clip (-0.1,-0.1)
+                --++ (-0, 1.2)
+                --++ (0.6, 0)
+                --++ (0, -0.6)
+                --++ (0.6, 0)
+                --++ (0, -1);
+            \path[draw,
+                line width = 0.5,
+                rounded corners=0.5]
+                (0,0) rectangle (1,1);
+        \end{scope}
+        \path[draw, line width = 0.5] (0.5, 0.5)
+            -- (1, 1);
+        \path[draw, line width = 0.5] (0.6, 1)
+            -- (1, 1) -- (1, 0.6);
+        }
+    }
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Mihir Sahu} \\ \vspace{4pt}
+    \small Austin, Texas, US \\ \vspace{4pt}
+    \small \raisebox{-0.1\height}\ www.mihirsahu.sh ~ \href{mailto:2002mihir@gmail.com}{\raisebox{-0.2\height}\  2002mihir@gmail.com} ~
+    \href{https://linkedin.com/in/the-mihir-sahu}{\raisebox{-0.2\height}\ linkedin.com/in/the-mihir-sahu \ExternalLink}  ~
+    \href{https://github.com/MihirSahu}{\raisebox{-0.2\height}\ github.com/MihirSahu \ExternalLink} ~
+    \vspace{-8pt}
+\end{center}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Visa}{Austin, TX}
+      {Software Engineer}{June 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Engineer on Visa's \textbf{EMVCo 3DS Directory Server}, supporting \textbf{30M+ daily online transactions} globally; implemented data-quality and recurring-transaction features across authentication flows}
+        \resumeItem{Validated \textbf{HSM-backed cryptographic flows} for payment authentication infrastructure, including AES/3DES key wrapping, RSA decryption, and FIPS-mode compatibility}
+        \resumeItem{Built an \textbf{LLM-powered regression analysis agent} using LangGraph and MCP servers, automating failure categorization and test case remediation; adopted by \textbf{5+ teams}}
+        \resumeItem{Architected and built \textbf{Relay}, an Electron-based AI development environment powered by the Claude Agent SDK, integrating enterprise MCP servers, native GitHub workflows, CDP-based browser automation with reusable agent skills, and SQLite FTS5 context retrieval across compaction}
+        \resumeItem{Selected for a \textbf{rare, organization-level equity award} for exceptional engineering impact across Visa Secure and internal developer tooling; personally recognized by senior engineering leadership}
+      \resumeItemListEnd
+
+    \resumeSubheading{Chevron}{Houston, TX}
+    {Software Engineer Intern}{May 2023 -- August 2023}
+        \resumeItemListStart
+        \resumeItem{Developed a web app to enable \textbf{5,000+ employees} to report incidents efficiently, increasing reporting accuracy by 23\%}
+        \resumeItem{Built an AI model on ServiceNow to automate tech support routing, \textbf{reducing resolution time by 30\%}}
+        \resumeItem{Designed a Cloud learning pathway that \textbf{cut employee onboarding time by 35\%} across infrastructure teams}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\href{https://bidout.app/}{BidOut/Breaker19 \ExternalLink}}{Houston, TX}
+      {Product / Project Management Assistant}{September 2023 -- December 2023}
+      \resumeItemListStart
+        \resumeItem{Supported the Breaker19 web and mobile launch by coordinating product scope, engineering execution, and release planning, achieving a \textbf{43\% faster deployment timeline}}
+        \resumeItem{Improved product quality by triaging bugs, reviewing implementation with developers, and wireframing \textbf{15+ mobile screens} in Figma, reducing bugs by \textbf{50\%}}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-10pt}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {\textbf{\href{https://unison.so/}{Unison \ExternalLink}} - \emph{React.js, TypeScript, Node.js}}{}
+          \resumeItemListStart
+            \resumeItem{Built a React/Node app for contact modeling, reminders, and relationship context}
+            \resumeItem{Raised pre-seed funding; joined OwlSpark/RedLabs and engaged Y Combinator}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+        \resumeProjectHeading
+          {\textbf{\href{https://github.com/MihirSahu/lattice}{Lattice \ExternalLink}} - \emph{TypeScript, Next.js, Docker, AWS S3, Cloudflare}}{}
+          \resumeItemListStart
+            \resumeItem{Built a self-hosted knowledge system that mirrors an Obsidian vault from S3 to a Raspberry Pi with a web UI}
+            \resumeItem{Containerized Next.js, QMD retrieval, OpenCode query, sync-worker, and scheduler services with Docker Compose}
+            \resumeItem{Secured external access with Cloudflare Tunnel and Access while keeping retrieval, query, and sync services internal-only}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+        \resumeProjectHeading
+          {\textbf{Homelab Automation} - \emph{Ansible, Docker Compose, WireGuard, Portainer, Cloudflare}}{}
+          \resumeItemListStart
+            \resumeItem{Wrote Ansible playbooks and roles to rebuild a Debian/Raspberry Pi home server with Docker, Portainer, WireGuard, OpenClaw, Plex, ntfy, and Cloudflare Tunnel services}
+            \resumeItem{Implemented Vault-backed secrets, generated Compose configs, systemd-managed services, and preflight guards to avoid overwriting existing deployments}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: TypeScript, Python, C/C++, Rust, Java, SQL} \\
+     \textbf{Tools \& Frameworks}{: React, Node.js, LangGraph, Redis, Jenkins, Karate, Docker, Postgres, AWS, Azure} \\
+     \textbf{Certifications}{: CompTIA Pentest+, Microsoft Certified: Azure Fundamentals, Certified SAFe 6 Practitioner} \\
+    }}
+ \end{itemize}
+ \vspace{-12pt}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Houston}{Houston, TX}
+      {Bachelor of Science in Computer Science}{December 2024}
+    \resumeSubSubheading
+    {Bachelor of Business Administration in Finance}{December 2024}
+  \resumeSubHeadingListEnd
+\vspace{-8pt}
+
+
+%-----------LEADERSHIP-----------
+\section{Leadership}
+  \resumeSubHeadingListStart
+    \resumeSubheading{\href{https://cougarcs.com/}{CougarCS \ExternalLink}}{Houston, TX}
+    {President}{December 2022 -- December 2023}
+        \resumeItemListStart
+            \resumeItem{Led a team of \textbf{16 officers} for the largest computer science organization at the University of Houston}
+            \resumeItem{Partnered with over \textbf{10 companies} to provide employment opportunities for \textbf{1,000+ students each semester}}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{8pt}
+
+\end{document}
