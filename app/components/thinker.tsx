@@ -7,7 +7,7 @@ type AsciiRow = readonly [x: number, y: number, text: string];
 type Frame = { duration: number; layers: readonly (readonly AsciiRow[])[] };
 type Animation = { width: number; height: number; frames: Frame[] };
 
-const INITIAL_DELAY_MS = 3_000;
+const INITIAL_DELAY_MS = 1_500;
 const REST_MS = 10_000;
 const COLORS = ["currentColor", "#98aa8f", "#e7a07b"];
 const ANIMATION_QUERY = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";

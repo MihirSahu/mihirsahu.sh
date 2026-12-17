@@ -14,11 +14,11 @@ The underlying `.html` URLs receive the same noindex header.
 
 ## Updating the content
 
-The reviewed source lives in the sibling `personal-server-automations` checkout:
+The reviewed source lives in the sibling `Troupe` checkout:
 
-- Policy: `apps/personal-bots/Sources/PersonalBots/Resources/PrivacyPolicy.txt`
-- Support: `apps/personal-bots/Publishing/support.txt`
-- Generator: `apps/personal-bots/scripts/prepare-publishing.py`
+- Policy: `Sources/PersonalBots/Resources/PrivacyPolicy.txt`
+- Support: `Publishing/support.txt`
+- Generator: `scripts/prepare-publishing.py`
 
 After editing the canonical text, run that generator, then copy its
 `Publishing/troupe/privacy/index.html` and `Publishing/troupe/support/index.html`
